@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos de Uso - SoundDeck</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #000000;
+      color: #ffffff;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: #000000;
+      padding: 25px 0;
+      border-bottom: 1px solid #1a1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 30px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    /* Logo */
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: #000000;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #222222;
+    }
+
+    .logo svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .brand-name {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 1px;
+    }
+
+    /* Container */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 30px 80px;
+    }
+
+    /* Title */
+    .title-section {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    .title-section h1 {
+      font-size: 2.2rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .title-section .subtitle {
+      color: #888888;
+      font-size: 0.95rem;
+    }
+
+    /* Intro */
+    .intro {
+      margin-bottom: 40px;
+      padding-left: 15px;
+      border-left: 2px solid #ffffff;
+      font-size: 0.95rem;
+      color: #cccccc;
+    }
+
+    /* Sections - sin cajas ni burbujas */
+    .section {
+      margin-bottom: 35px;
+    }
+
+    .section h2 {
+      font-size: 1.25rem;
+      color: #ffffff;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .section p,
+    .section li {
+      color: #bbbbbb;
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    .section ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 10px;
+    }
+
+    .section ul li {
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 5px;
+      height: 5px;
+      background: #ffffff;
+      border-radius: 50%;
+    }
+
+    .section ol {
+      padding-left: 22px;
+      margin-top: 10px;
+    }
+
+    .section ol li {
+      margin-bottom: 8px;
+    }
+
+    .section ol li::marker {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    /* Contacto */
+    .contact-box {
+      margin-top: 45px;
+      padding-top: 30px;
+      border-top: 1px solid #1a1a1a;
+      text-align: center;
+    }
+
+    .contact-box h2 {
+      color: #ffffff;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .contact-box p {
+      color: #bbbbbb;
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+    }
+
+    .contact-box .email {
+      display: inline-block;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s, transform 0.2s;
+      word-break: break-all;
+    }
+
+    .contact-box .email:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px 20px;
+      color: #666666;
+      font-size: 0.85rem;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    footer .brand {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px 15px 60px;
+      }
+
+      .title-section h1 {
+        font-size: 1.5rem;
+      }
+
+      .header-content {
+        padding: 0 15px;
+      }
+
+      .brand-name {
+        font-size: 20px;
+      }
+
+      .logo {
+        width: 40px;
+        height: 40px;
+      }
+
+      .logo svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      .section h2 {
+        font-size: 1.1rem;
+      }
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #000000;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #333333;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <!-- Logo SoundDeck: barra corta, barra larga y triángulo play -->
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="6" y="16" width="6" height="16" rx="3" fill="#FFFFFF"/>
+          <rect x="16" y="10" width="6" height="28" rx="3" fill="#FFFFFF"/>
+          <path d="M28 15 L42 24 L28 33 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="brand-name">SoundDeck</div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="title-section">
+      <h1>Términos de Uso</h1>
+      <p class="subtitle">Última actualización: 15 de junio de 2024</p>
+    </div>
+
+    <div class="intro">
+      <p>
+        Bienvenido a <strong>SoundDeck</strong>. Al descargar, instalar o utilizar nuestra aplicación
+        de reproducción de música local, aceptas cumplir con los presentes Términos de Uso.
+        Si no estás de acuerdo con alguno de ellos, te solicitamos no utilizar la aplicación.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>1. Descripción del servicio</h2>
+      <p>
+        <strong>SoundDeck</strong> es una aplicación móvil y de escritorio diseñada para la
+        reproducción de archivos de música almacenados localmente en tu dispositivo. La aplicación
+        te permite organizar, reproducir, crear listas de reproducción y gestionar tu biblioteca
+        musical sin necesidad de conexión a internet.
+      </p>
+      <ul>
+        <li>Reproducción de formatos de audio compatibles (MP3, WAV, FLAC, AAC, OGG, entre otros).</li>
+        <li>Organización de tu biblioteca local por artistas, álbumes y géneros.</li>
+        <li>Creación de listas de reproducción personalizadas.</li>
+        <li>Ecualizador y controles de reproducción avanzados.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>2. Uso permitido</h2>
+      <p>
+        SoundDeck te otorga una licencia personal, no exclusiva, no transferible y revocable
+        para usar la aplicación con fines personales y no comerciales. Al usar SoundDeck, aceptas:
+      </p>
+      <ol>
+        <li>Utilizar la aplicación únicamente con archivos de audio que poseas legalmente o sobre los cuales tengas derechos de uso.</li>
+        <li>No modificar, descompilar, realizar ingeniería inversa ni redistribuir la aplicación sin autorización expresa.</li>
+        <li>No utilizar la aplicación para fines ilegales o no autorizados.</li>
+        <li>No intentar eludir las medidas de seguridad o protección de la aplicación.</li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <h2>3. Propiedad de los archivos y contenido</h2>
+      <p>
+        SoundDeck <strong>no almacena, transmite ni comparte</strong> tus archivos de música.
+        Todos los archivos que reproduces permanecen en tu dispositivo y son de tu exclusiva
+        propiedad o responsabilidad.
+      </p>
+      <ul>
+        <li>Eres el único responsable de los derechos de autor de los archivos que reproduces.</li>
+        <li>SoundDeck no se hace responsable del uso indebido de contenido protegido por derechos de autor.</li>
+        <li>La aplicación no requiere cuenta de usuario ni conexión a servidores externos para funcionar.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>4. Privacidad y datos</h2>
+      <p>
+        SoundDeck respeta tu privacidad. La aplicación funciona de manera local y
+        <strong>no recopila ni transmite datos personales</strong> a servidores externos. Toda la
+        información de tu biblioteca musical, listas de reproducción y preferencias se almacena
+        únicamente en tu dispositivo.
+      </p>
+      <ul>
+        <li>No solicitamos permisos de acceso a internet para funciones principales.</li>
+        <li>Los datos de uso y preferencias se guardan localmente en tu dispositivo.</li>
+        <li>Puedes eliminar todos los datos de la aplicación en cualquier momento desinstalándola o borrando su caché.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>5. Actualizaciones y disponibilidad</h2>
+      <p>
+        Nos reservamos el derecho de actualizar, modificar o descontinuar SoundDeck en cualquier
+        momento, con o sin previo aviso. Las actualizaciones pueden incluir correcciones de errores,
+        mejoras de rendimiento o nuevas funciones.
+      </p>
+      <ul>
+        <li>No garantizamos que la aplicación esté libre de errores o interrupciones.</li>
+        <li>Nos reservamos el derecho de suspender el soporte de versiones antiguas.</li>
+        <li>Las actualizaciones son recomendadas para el correcto funcionamiento de la aplicación.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>6. Limitación de responsabilidad</h2>
+      <p>
+        SoundDeck se proporciona «tal cual» y «según disponibilidad». En la medida permitida por
+        la ley aplicable, no nos hacemos responsables de:
+      </p>
+      <ul>
+        <li>Pérdida de datos, archivos de música o listas de reproducción.</li>
+        <li>Daños directos o indirectos derivados del uso de la aplicación.</li>
+        <li>Incompatibilidades con dispositivos específicos o versiones de sistemas operativos.</li>
+        <li>Contenido de terceros reproducido a través de la aplicación.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>7. Derechos de propiedad intelectual</h2>
+      <p>
+        SoundDeck, su logotipo, diseño, código fuente, marcas registradas y todo el contenido
+        relacionado son propiedad exclusiva de sus desarrolladores. Queda prohibido el uso no
+        autorizado de estos elementos.
+      </p>
+      <ul>
+        <li>El nombre y logotipo de SoundDeck son marcas propias de la aplicación.</li>
+        <li>No se permite el uso de la marca SoundDeck sin autorización previa por escrito.</li>
+        <li>La interfaz, iconos y recursos gráficos están protegidos por las leyes de propiedad intelectual.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>8. Modificaciones de los términos</h2>
+      <p>
+        Podemos actualizar estos Términos de Uso periódicamente. Te notificaremos sobre
+        cambios importantes a través de la aplicación o de nuestro sitio web. El uso continuado
+        de SoundDeck después de cualquier modificación constituye tu aceptación de los nuevos términos.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>9. Legislación aplicable</h2>
+      <p>
+        Estos Términos de Uso se rigen por las leyes del país donde se distribuye la
+        aplicación. Cualquier disputa relacionada con el uso de SoundDeck se resolverá conforme
+        a la legislación vigente en la jurisdicción correspondiente.
+      </p>
+    </div>
+
+    <div class="contact-box">
+      <h2>¿Tienes preguntas?</h2>
+      <p>
+        Si tienes dudas sobre estos Términos de Uso o sobre el funcionamiento de SoundDeck,
+        no dudes en contactarnos.
+      </p>
+      <a href="mailto:web.i.am.jesus.adrian.1@gmail.com" class="email">web.i.am.jesus.adrian.1@gmail.com</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2024 <span class="brand">SoundDeck</span>. Todos los derechos reservados.</p>
+    <p style="margin-top: 6px;">Reproductor de música local.</p>
+  </footer>
+
+</body>
+</html>
